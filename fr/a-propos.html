@@ -4,63 +4,63 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>À propos — Simulacre</title>
-    <meta name="description" content="SIMULACRE explore la frontière entre réalité et illusion à travers le cinéma, la philosophie et les technologies.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../css/style.css">
+    <meta name="description" content="Simulacre, projet éditorial individuel de Maël Pecquet--Valleix, BUT MMI Montbéliard.">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="fr" href="/fr/a-propos.html">
+    <link rel="alternate" hreflang="en" href="/en/about.html">
+    <link rel="stylesheet" href="/css/style.css">
   </head>
   <body>
     <header class="entete">
-      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-      <button class="entete__bouton" type="button" popovertarget="menu">
-        <img src="../assets/icons/menu.svg" alt="Ouvrir le menu" width="44" height="44">
+      <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+      <button class="bouton-icone" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img class="bouton-icone__image" src="/img/menu.svg" alt="" width="20" height="14">
       </button>
-
-      <nav class="menu" id="menu" popover aria-label="Menu principal">
-        <div class="menu__haut">
-          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-            <img src="../assets/icons/close.svg" alt="Fermer le menu" width="44" height="44">
-          </button>
-        </div>
-        <p class="libelle">// Navigation</p>
-        <ul class="menu__liste">
-          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
-          <li><a class="bouton bouton--menu" href="glossaire.html">Glossaire →</a></li>
-          <li><a class="bouton bouton--menu" href="autres-projets.html">Autres projets →</a></li>
-          <li><a class="bouton bouton--menu" href="a-propos.html">À propos →</a></li>
-          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
-          <li><a class="bouton bouton--menu" href="../en/about.html" hreflang="en">FR / Switch to English</a></li>
-        </ul>
-        <p class="menu__slogan">Le réel mérite qu’on le questionne.</p>
-      </nav>
     </header>
 
-    <main>
-      <section class="page a-propos">
-        <p class="libelle">// À propos</p>
-        <h1>Simulacre</h1>
-        <p class="a-propos__accroche">Et si le réel n’était qu’une simulation ?</p>
-        <p class="a-propos__texte">SIMULACRE explore la frontière entre réalité et illusion à travers le cinéma, la philosophie et les technologies.</p>
-        <p class="a-propos__texte">Ce projet éditorial étudiant réunit cinq articles, de Matrix à Jean Baudrillard, en passant par la réalité virtuelle.</p>
-        <a class="bouton bouton--contour" href="contact.html">Me contacter →</a>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <div class="menu__haut">
+        <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+        <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+          <img class="bouton-icone__image" src="/img/fermer.svg" alt="" width="18" height="18">
+        </button>
+      </div>
+      <p class="libelle">// NAVIGATION</p>
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/articles.html">Articles →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/glossaire.html">Glossaire →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/autres-projets.html">Autres projets →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/a-propos.html">À propos →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/contact.html">Contact →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/about.html" hreflang="en" lang="en">FR / Switch to English</a></li>
+      </ul>
+      <p class="menu__slogan">LE RÉEL MÉRITE QU’ON LE QUESTIONNE.</p>
+    </nav>
+
+    <main class="contenu">
+      <section class="page">
+        <p class="libelle libelle--bleu">// À PROPOS</p>
+        <h1 class="titre-page">SIMULACRE</h1>
+        <p class="page__accroche">Et si le réel n’était qu’une simulation ?</p>
+        <p class="page__intro">SIMULACRE explore la frontière entre réalité et illusion à travers le cinéma, la philosophie et les technologies.</p>
+        <p class="page__intro">Ce projet éditorial étudiant réunit cinq articles, de <cite>Matrix</cite> à Jean Baudrillard, en passant par la réalité virtuelle.</p>
+        <a class="bouton bouton--bleu" href="/fr/contact.html">Me contacter →</a>
       </section>
 
       <section class="complements">
-        <h2 class="titre-section titre-section--petit">Derrière le projet</h2>
+        <h2 class="titre-section">Derrière le projet</h2>
         <p>Je suis Maël Pecquet--Valleix, étudiant en première année de BUT MMi à Montbéliard. SIMULACRE est mon projet éditorial individuel.</p>
         <p>Ma démarche relie la fiction, les idées philosophiques et les technologies documentées. Chaque article distingue ce qu’un film imagine, ce qu’un auteur avance et ce qui existe réellement.</p>
-        <ul class="complements__liens">
-          <li><a class="lien" href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Découvrir la formation MMi ↗</a></li>
-        </ul>
+        <p><a class="lien-bleu" href="https://mmi-montbeliard.fr/">Découvrir la formation MMi ↗</a></p>
       </section>
     </main>
 
     <footer class="pied">
       <p class="pied__logo">[ SIMULACRE ]</p>
       <p class="pied__nom">Maël Pecquet--Valleix</p>
-      <p class="pied__info">Groupe de TP · C1</p>
-      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
-      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMi de Montbéliard</a></p>
+      <p class="pied__texte">Groupe de TP · C1</p>
+      <p class="pied__texte"><a class="lien-bleu" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__texte">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département <a class="lien-bleu" href="https://mmi-montbeliard.fr/">MMi de Montbéliard</a>.</p>
     </footer>
   </body>
 </html>

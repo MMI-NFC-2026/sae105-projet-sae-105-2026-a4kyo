@@ -5,109 +5,108 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Simulacres et Simulation: reading beyond the image — Simulacre</title>
     <meta name="description" content="Published by Galilée in 1981, Jean Baudrillard’s essay examines signs, media and our relationship with reality.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="en" href="/en/baudrillard.html">
+    <link rel="alternate" hreflang="fr" href="/fr/baudrillard.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
   </head>
   <body>
     <header class="entete">
-      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — home">[ SIMULACRE ]</a>
-      <button class="entete__bouton" type="button" popovertarget="menu">
-        <img src="../assets/icons/menu.svg" alt="Open the menu" width="44" height="44">
+      <a class="logo" href="/en/">[ SIMULACRE ]</a>
+      <button class="bouton-icone" type="button" popovertarget="menu" aria-label="Open the menu">
+        <img class="bouton-icone__image" src="/img/menu.svg" alt="" width="20" height="14">
       </button>
-
-      <nav class="menu" id="menu" popover aria-label="Main menu">
-        <div class="menu__haut">
-          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — home">[ SIMULACRE ]</a>
-          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-            <img src="../assets/icons/close.svg" alt="Close the menu" width="44" height="44">
-          </button>
-        </div>
-        <p class="libelle">// Explore</p>
-        <ul class="menu__liste">
-          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
-          <li><a class="bouton bouton--menu" href="glossary.html">Glossary →</a></li>
-          <li><a class="bouton bouton--menu" href="other-projects.html">Other projects →</a></li>
-          <li><a class="bouton bouton--menu" href="about.html">About →</a></li>
-          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
-          <li><a class="bouton bouton--menu" href="../fr/baudrillard.html" hreflang="fr">EN / Passer en français</a></li>
-        </ul>
-        <p class="menu__slogan">Reality is worth questioning.</p>
-      </nav>
     </header>
 
-    <main>
+    <nav class="menu" id="menu" popover aria-label="Main menu">
+      <div class="menu__haut">
+        <a class="logo" href="/en/">[ SIMULACRE ]</a>
+        <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close the menu">
+          <img class="bouton-icone__image" src="/img/fermer.svg" alt="" width="18" height="18">
+        </button>
+      </div>
+      <p class="libelle">// NAVIGATION</p>
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/articles.html">Articles →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/glossary.html">Glossary →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/other-projects.html">Other projects →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/about.html">About →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/contact.html">Contact →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/baudrillard.html" hreflang="fr" lang="fr">EN / Passer en français</a></li>
+      </ul>
+      <p class="menu__slogan">REALITY DESERVES TO BE QUESTIONED.</p>
+    </nav>
+
+    <main class="contenu">
       <article class="article">
         <header class="article__entete">
-          <a class="article__retour" href="index.html">← Home</a>
+          <a class="retour" href="/en/">← Home</a>
           <p class="libelle">// 04 — Book</p>
-          <h1 class="article__titre">Simulacres et Simulation: reading beyond the image</h1>
+          <h1 class="titre-article"><cite lang="fr">Simulacres et Simulation</cite>: reading beyond the image</h1>
           <p class="article__auteur">Maël Pecquet--Valleix</p>
           <p class="article__lecture">2 min read / EN</p>
         </header>
 
-        <p class="article__chapo">Published by Galilée in 1981, Jean Baudrillard’s essay examines signs, media and our relationship with reality.</p>
+        <p class="chapo">Published by Galilée in <time datetime="1981">1981</time>, Jean Baudrillard’s essay examines signs, media and our relationship with reality.</p>
 
-        <figure class="article__figure">
-          <img src="../assets/img/a4-couverture.webp" alt="Cover of Jean Baudrillard’s book Simulacres et Simulation, Galilée edition." width="200" height="324">
-          <figcaption><a href="https://commons.wikimedia.org/wiki/File:Simulacres_et_Simulation.jpg">Simulacres et Simulation: the actual French cover. Éditions Galilée. Scan via Wikimedia Commons.</a></figcaption>
+        <figure class="figure">
+          <img class="figure__image" src="/img/a4-couverture.webp" alt="Cover of the book Simulacres et Simulation by Jean Baudrillard, Galilée." width="200" height="324" data-grande-image="/img/a4-couverture.webp">
+          <figcaption class="figure__legende"><a class="figure__lien" href="https://commons.wikimedia.org/wiki/File:Simulacres_et_Simulation.jpg"><cite lang="fr">Simulacres et Simulation</cite>: the actual French cover. Éditions Galilée. Scan via Wikimedia Commons.</a></figcaption>
         </figure>
-
-        <h2>An essay, not a screenplay</h2>
-
-        <p>Simulacres et Simulation is not the screenplay for a world where human beings are trapped inside a computer. The essay examines the role of signs and models in our experience. This distinction matters because its appearance in The Matrix can lead readers to expect science fiction. Opening the book requires setting that expectation aside and following a philosophical argument. Instead of looking for a character to identify with, readers encounter propositions to understand and discuss. A useful first idea is that a representation does not always remain separate from the reality it claims merely to describe or show us.</p>
-
-        <figure class="article__figure">
-          <img src="../assets/img/a4-baudrillard.webp" alt="Black and white portrait of Jean Baudrillard." width="327" height="327" loading="lazy">
-          <figcaption><a href="https://commons.wikimedia.org/wiki/File:Jean_Baudrillard_portret.jpg">Jean Baudrillard, the author of the essay. Europeangraduateschool; crop by M. D. Dekker. CC BY-SA 2.5.</a></figcaption>
+        <h2 class="article__titre">An essay, not a screenplay</h2>
+        <p class="article__texte"><cite lang="fr">Simulacres et Simulation</cite> is not the screenplay for a world where human beings are trapped inside a computer. The essay examines the role of signs and models in our experience. This distinction matters because its appearance in <cite>The Matrix</cite> can lead readers to expect science fiction. Opening the book requires setting that expectation aside and following a philosophical argument. Instead of looking for a character to identify with, readers encounter propositions to understand and discuss. A useful first idea is that a representation does not always remain separate from the reality it claims merely to describe or show us.</p>
+        <figure class="figure">
+          <img class="figure__image" src="/img/a4-baudrillard.webp" alt="Black and white portrait of Jean Baudrillard." width="349" height="349" data-grande-image="/img/a4-baudrillard.webp">
+          <figcaption class="figure__legende"><a class="figure__lien" href="https://commons.wikimedia.org/wiki/File:Jean_Baudrillard_portret.jpg">Jean Baudrillard, the author of the essay. Europeangraduateschool; crop by M. D. Dekker. CC BY-SA 2.5.</a></figcaption>
         </figure>
-
-        <h2>A question to guide your reading</h2>
-
-        <p>What happens when a model becomes the standard by which an experience is judged? Imagine preparing for a journey entirely through idealised pictures. On arrival, someone might compare every landscape with those representations instead of paying attention to what is actually there. This contemporary example introduces the question without replacing the book’s own analyses. It shows how an image can prepare our gaze and organise feelings of disappointment or satisfaction. The model no longer merely helps us recognise something. It already supplies the criteria by which we decide whether the experience is successful, authentic or worth remembering and sharing.</p>
-
+        <h2 class="article__titre">A question to guide your reading</h2>
+        <p class="article__texte">What happens when a model becomes the standard by which an experience is judged? Imagine preparing for a journey entirely through idealised pictures. On arrival, someone might compare every landscape with those representations instead of paying attention to what is actually there. This contemporary example introduces the question without replacing the book’s own analyses. It shows how an image can prepare our gaze and organise feelings of disappointment or satisfaction. The model no longer merely helps us recognise something. It already supplies the criteria by which we decide whether the experience is successful, authentic or worth remembering and sharing.</p>
         <aside class="a-retenir">
           <p class="libelle">Key idea</p>
           <p class="a-retenir__texte">Read the source before reshaping its meaning.</p>
         </aside>
+        <h2 class="article__titre">Return to the source</h2>
+        <p class="article__texte">Reading this text therefore means slowing down and placing each striking phrase within its argument. An isolated quotation might appear to explain every digital image, although its context gives it a more specific meaning. Consulting a copy allows readers to check the passage, chapter and edition, then separate the author’s words from their own interpretation. They can also note examples that challenge the theory, turning reading into a discussion. The book provides tools for questioning representations; it is not evidence that our universe is a computer system. Keeping this distinction in mind makes the reading both more careful and more productive.</p>
 
-        <h2>Return to the source</h2>
-
-        <p>Reading this text therefore means slowing down and placing each striking phrase within its argument. An isolated quotation might appear to explain every digital image, although its context gives it a more specific meaning. Consulting a copy allows readers to check the passage, chapter and edition, then separate the author’s words from their own interpretation. They can also note examples that challenge the theory, turning reading into a discussion. The book provides tools for questioning representations; it is not evidence that our universe is a computer system. Keeping this distinction in mind makes the reading both more careful and more productive.</p>
-
-        <footer class="article__pied">
-          <h2 class="libelle">References</h2>
-          <p class="article__references">The Matrix — The Wachowskis, 1999.<br>
-          Jean Baudrillard — <cite>Simulacres et Simulation</cite>, Galilée, 1981.</p>
-          <h2 class="libelle">Continue reading</h2>
-          <ul class="article__suite">
-            <li><a class="bouton bouton--suivant" href="virtual-reality-ai.html">Next article →</a></li>
-            <li><a class="bouton" href="articles.html">← All articles</a></li>
-          </ul>
+        <footer class="references">
+          <p class="libelle">References</p>
+          <p class="references__texte"><cite>The Matrix</cite> — The Wachowskis, 1999.<br>Jean Baudrillard — <cite lang="fr">Simulacres et Simulation</cite>, Galilée, 1981.</p>
         </footer>
+
+        <nav class="continuer" aria-label="Continue reading">
+          <p class="libelle">Continue reading</p>
+          <ul class="continuer__liste">
+            <li class="continuer__item"><a class="bouton bouton--accent" href="/en/virtual-reality-ai.html">Next article →</a></li>
+            <li class="continuer__item"><a class="bouton" href="/en/articles.html">← All articles</a></li>
+          </ul>
+        </nav>
       </article>
 
       <section class="complements">
-        <h2 class="titre-section titre-section--petit">A passage to question</h2>
-        <figure class="carte">
-          <blockquote class="carte__titre">
+        <h2 class="titre-section">A passage to question</h2>
+        <figure class="citation">
+          <blockquote class="citation__texte">
             <p>“The map now precedes the territory.”</p>
           </blockquote>
-          <figcaption class="carte__texte">Jean Baudrillard, <cite>Simulacres et Simulation</cite>, Galilée, 1981. “La précession des simulacres”. Translation for this project.</figcaption>
+          <figcaption class="citation__source">Jean Baudrillard, <cite lang="fr">Simulacres et Simulation</cite>, Galilée, 1981. <span lang="fr">« La précession des simulacres »</span>. Translation for this project.</figcaption>
         </figure>
         <p>The model can organise how we perceive the world. This excerpt questions the power of representations; it does not establish computer simulation as a fact.</p>
-        <ul class="complements__liens">
-          <li><a class="lien" href="https://books.google.com/books?printsec=frontcover&amp;vid=ISBN2718602104">Book record and preview ↗</a></li>
-          <li><a class="lien" href="https://search.worldcat.org/title/Simulacres-et-simulation/oclc/7773126">WorldCat ↗</a></li>
-        </ul>
+        <p><a class="lien-bleu" href="https://books.google.com/books?printsec=frontcover&amp;vid=ISBN2718602104">Book record and preview ↗</a></p>
+        <p><a class="lien-bleu" href="https://search.worldcat.org/title/Simulacres-et-simulation/oclc/7773126">WorldCat ↗</a></p>
       </section>
     </main>
+
+    <dialog class="visionneuse" id="visionneuse" aria-label="Enlarged image">
+      <img class="visionneuse__image" src="/img/a4-couverture.webp" alt="" width="350" height="350">
+    </dialog>
 
     <footer class="pied">
       <p class="pied__logo">[ SIMULACRE ]</p>
       <p class="pied__nom">Maël Pecquet--Valleix</p>
-      <p class="pied__info">Tutorial group · C1</p>
-      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
-      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Project created in 2026 as an educational exercise at the MMi department in Montbéliard.</a></p>
+      <p class="pied__texte">Tutorial group · C1</p>
+      <p class="pied__texte"><a class="lien-bleu" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__texte">Project created in 2026 as a teaching exercise at the <a class="lien-bleu" href="https://mmi-montbeliard.fr/">MMi department in Montbéliard</a>.</p>
     </footer>
   </body>
 </html>

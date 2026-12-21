@@ -4,101 +4,120 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Simulacre — Et si le réel n’était qu’une simulation ?</title>
-    <meta name="description" content="Simulacre, un blog étudiant sur la perception, les technologies et l’illusion : Matrix, Baudrillard, réalité virtuelle.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../css/style.css">
+    <meta name="description" content="Simulacre : un blog sur la perception, les technologies et l’illusion, de Matrix à Baudrillard.">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="fr" href="/fr/">
+    <link rel="alternate" hreflang="en" href="/en/">
+    <link rel="stylesheet" href="/css/style.css">
   </head>
   <body>
     <header class="entete">
-      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-      <button class="entete__bouton" type="button" popovertarget="menu">
-        <img src="../assets/icons/menu.svg" alt="Ouvrir le menu" width="44" height="44">
+      <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+      <button class="bouton-icone" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img class="bouton-icone__image" src="/img/menu.svg" alt="" width="20" height="14">
       </button>
-
-      <nav class="menu" id="menu" popover aria-label="Menu principal">
-        <div class="menu__haut">
-          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-            <img src="../assets/icons/close.svg" alt="Fermer le menu" width="44" height="44">
-          </button>
-        </div>
-        <p class="libelle">// Navigation</p>
-        <ul class="menu__liste">
-          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
-          <li><a class="bouton bouton--menu" href="glossaire.html">Glossaire →</a></li>
-          <li><a class="bouton bouton--menu" href="autres-projets.html">Autres projets →</a></li>
-          <li><a class="bouton bouton--menu" href="a-propos.html">À propos →</a></li>
-          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
-          <li><a class="bouton bouton--menu" href="../en/index.html" hreflang="en">FR / Switch to English</a></li>
-        </ul>
-        <p class="menu__slogan">Le réel mérite qu’on le questionne.</p>
-      </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <p class="hero__surtitre">// Réalité non vérifiée</p>
-        <h1 class="hero__titre">Et si le réel n’était qu’une simulation ?</h1>
-        <p class="hero__texte">Un blog sur la perception, les technologies et l’illusion.</p>
-        <img class="hero__image" src="../assets/img/morpheus.webp" alt="Morpheus tend deux pilules : une rouge dans la main droite, une bleue dans la main gauche." width="393" height="374">
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <div class="menu__haut">
+        <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+        <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+          <img class="bouton-icone__image" src="/img/fermer.svg" alt="" width="18" height="18">
+        </button>
+      </div>
+      <p class="libelle">// NAVIGATION</p>
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/articles.html">Articles →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/glossaire.html">Glossaire →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/autres-projets.html">Autres projets →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/a-propos.html">À propos →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/contact.html">Contact →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/" hreflang="en" lang="en">FR / Switch to English</a></li>
+      </ul>
+      <p class="menu__slogan">LE RÉEL MÉRITE QU’ON LE QUESTIONNE.</p>
+    </nav>
 
-        <div class="pilules">
-          <div class="pilule">
-            <p class="pilule__nom">Pilule rouge</p>
-            <p class="pilule__texte">Découvrir la vérité</p>
-            <a class="bouton bouton--contour" href="matrix.html">Entrer dans Matrix →</a>
-          </div>
-          <div class="pilule pilule--bleue">
-            <p class="pilule__nom">Pilule bleue</p>
-            <p class="pilule__texte">Rester dans l’illusion</p>
-            <a class="bouton bouton--contour" href="articles.html">Explorer les articles →</a>
-          </div>
+    <main class="accueil">
+      <section class="hero">
+        <img class="hero__pluie" src="/img/hero-pluie.webp" alt="" width="392" height="836">
+        <div class="hero__texte">
+          <p class="hero__surtitre">// RÉALITÉ NON VÉRIFIÉE</p>
+          <h1 class="hero__titre">ET SI LE RÉEL N’ÉTAIT QU’UNE SIMULATION ?</h1>
+          <p class="hero__intro">Un blog sur la perception, les technologies et l’illusion.</p>
         </div>
+        <img class="hero__image" src="/img/hero-morpheus.webp" alt="Morpheus, de Matrix, tend une pilule rouge et une pilule bleue." width="393" height="374">
+        <ul class="pilules">
+          <li class="pilule pilule--rouge">
+            <p class="pilule__nom">PILULE ROUGE</p>
+            <p class="pilule__texte">Découvrir la vérité</p>
+            <a class="bouton bouton--pilule bouton--rouge" href="/fr/matrix.html">Entrer dans Matrix →</a>
+          </li>
+          <li class="pilule pilule--bleue">
+            <p class="pilule__nom">PILULE BLEUE</p>
+            <p class="pilule__texte">Rester dans l’illusion</p>
+            <a class="bouton bouton--pilule bouton--bleu" href="/fr/articles.html">Explorer les articles →</a>
+          </li>
+        </ul>
       </section>
 
-      <section class="a-la-une">
-        <h2 class="a-la-une__titre">Les articles</h2>
-        <ul class="liste-cartes">
-          <li>
-            <a class="carte-article carte-article--futur" href="futur-simule.html">
-              <p class="carte-article__libelle">// 01 — Prospective</p>
-              <h3 class="carte-article__titre">Le futur antérieur</h3>
-              <p class="carte-article__texte">Quand les mondes virtuels deviennent notre quotidien.</p>
-              <p class="carte-article__lien">Lire l’article →</p>
-            </a>
-          </li>
-          <li>
-            <a class="carte-article carte-article--theorie" href="theorie-simulation.html">
-              <p class="carte-article__libelle">// 02 — Philosophie</p>
-              <h3 class="carte-article__titre">La théorie de la simulation</h3>
-              <p class="carte-article__texte">Peut-on encore distinguer le vrai de l’illusion ?</p>
-              <p class="carte-article__lien">Lire l’article →</p>
-            </a>
-          </li>
-          <li>
-            <a class="carte-article carte-article--matrix" href="matrix.html">
-              <p class="carte-article__libelle">// 03 — Cinéma</p>
-              <h3 class="carte-article__titre">Matrix : une réalité fabriquée</h3>
-              <p class="carte-article__texte">Le film qui a changé notre regard sur le réel.</p>
-              <p class="carte-article__lien">Lire l’article →</p>
-            </a>
-          </li>
-          <li>
-            <a class="carte-article carte-article--baudrillard" href="baudrillard.html">
-              <p class="carte-article__libelle">// 04 — Théorie</p>
-              <h3 class="carte-article__titre">Baudrillard et les simulacres</h3>
-              <p class="carte-article__texte">Ce que Simulacres et Simulation nous apprend.</p>
-              <p class="carte-article__lien">Lire l’article →</p>
-            </a>
-          </li>
-          <li>
-            <a class="carte-article carte-article--numerique" href="realite-virtuelle-ia.html">
-              <p class="carte-article__libelle">// 05 — Technologie</p>
-              <h3 class="carte-article__titre">Sommes-nous déjà dans la simulation ?</h3>
-              <p class="carte-article__texte">Réalité virtuelle, IA et technologies d’aujourd’hui.</p>
-              <p class="carte-article__lien">Lire l’article →</p>
-            </a>
-          </li>
+      <section class="section-articles">
+        <h2 class="section-articles__titre">LES ARTICLES</h2>
+        <ul class="cartes">
+        <li class="cartes__item">
+          <a class="carte" href="/fr/futur-simule.html">
+            <img class="carte__image" src="/img/carte-1.webp" alt="" width="349" height="202">
+            <span class="carte__contenu">
+              <span class="carte__rubrique">// 01 — PROSPECTIVE</span>
+              <span class="carte__titre">LE FUTUR ANTÉRIEUR</span>
+              <span class="carte__texte">Quand les mondes virtuels deviennent notre quotidien.</span>
+              <span class="carte__lire" aria-hidden="true">LIRE L’ARTICLE →</span>
+            </span>
+          </a>
+        </li>
+        <li class="cartes__item">
+          <a class="carte" href="/fr/theorie-simulation.html">
+            <img class="carte__image" src="/img/carte-2.webp" alt="" width="349" height="202">
+            <span class="carte__contenu">
+              <span class="carte__rubrique">// 02 — PHILOSOPHIE</span>
+              <span class="carte__titre">LA THÉORIE DE LA SIMULATION</span>
+              <span class="carte__texte">Peut-on encore distinguer le vrai de l’illusion ?</span>
+              <span class="carte__lire" aria-hidden="true">LIRE L’ARTICLE →</span>
+            </span>
+          </a>
+        </li>
+        <li class="cartes__item">
+          <a class="carte" href="/fr/matrix.html">
+            <img class="carte__image" src="/img/carte-3.webp" alt="" width="349" height="202">
+            <span class="carte__contenu">
+              <span class="carte__rubrique">// 03 — CINÉMA</span>
+              <span class="carte__titre">MATRIX : UNE RÉALITÉ FABRIQUÉE</span>
+              <span class="carte__texte">Le film qui a changé notre regard sur le réel.</span>
+              <span class="carte__lire" aria-hidden="true">LIRE L’ARTICLE →</span>
+            </span>
+          </a>
+        </li>
+        <li class="cartes__item">
+          <a class="carte" href="/fr/baudrillard.html">
+            <img class="carte__image" src="/img/carte-4.webp" alt="" width="349" height="202">
+            <span class="carte__contenu">
+              <span class="carte__rubrique">// 04 — THÉORIE</span>
+              <span class="carte__titre">BAUDRILLARD ET LES SIMULACRES</span>
+              <span class="carte__texte">Ce que <cite>Simulacres et Simulation</cite> nous apprend.</span>
+              <span class="carte__lire" aria-hidden="true">LIRE L’ARTICLE →</span>
+            </span>
+          </a>
+        </li>
+        <li class="cartes__item">
+          <a class="carte" href="/fr/realite-virtuelle-ia.html">
+            <img class="carte__image" src="/img/carte-5.webp" alt="" width="349" height="202">
+            <span class="carte__contenu">
+              <span class="carte__rubrique">// 05 — TECHNOLOGIE</span>
+              <span class="carte__titre">SOMMES-NOUS DÉJÀ DANS LA SIMULATION ?</span>
+              <span class="carte__texte">Réalité virtuelle, IA et technologies d’aujourd’hui.</span>
+              <span class="carte__lire" aria-hidden="true">LIRE L’ARTICLE →</span>
+            </span>
+          </a>
+        </li>
         </ul>
       </section>
     </main>
@@ -106,9 +125,9 @@
     <footer class="pied">
       <p class="pied__logo">[ SIMULACRE ]</p>
       <p class="pied__nom">Maël Pecquet--Valleix</p>
-      <p class="pied__info">Groupe de TP · C1</p>
-      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
-      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMi de Montbéliard</a></p>
+      <p class="pied__texte">Groupe de TP · C1</p>
+      <p class="pied__texte"><a class="lien-bleu" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__texte">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département <a class="lien-bleu" href="https://mmi-montbeliard.fr/">MMi de Montbéliard</a>.</p>
     </footer>
   </body>
 </html>
