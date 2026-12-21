@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Simulacre</title>
+    <meta name="description" content="A comment on an article or a question about the project? Send me a message.">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="entete">
+      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — home">[ SIMULACRE ]</a>
+      <button class="entete__bouton" type="button" popovertarget="menu">
+        <img src="../assets/icons/menu.svg" alt="Open the menu" width="44" height="44">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Main menu">
+        <div class="menu__haut">
+          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — home">[ SIMULACRE ]</a>
+          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="../assets/icons/close.svg" alt="Close the menu" width="44" height="44">
+          </button>
+        </div>
+        <p class="libelle">// Explore</p>
+        <ul class="menu__liste">
+          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
+          <li><a class="bouton bouton--menu" href="glossary.html">Glossary →</a></li>
+          <li><a class="bouton bouton--menu" href="other-projects.html">Other projects →</a></li>
+          <li><a class="bouton bouton--menu" href="about.html">About →</a></li>
+          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
+          <li><a class="bouton bouton--menu" href="../fr/contact.html" hreflang="fr">EN / Passer en français</a></li>
+        </ul>
+        <p class="menu__slogan">Reality is worth questioning.</p>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page">
+        <p class="libelle">// Contact</p>
+        <h1>A question about reality?</h1>
+        <p class="page__intro">A comment on an article or a question about the project? Send me a message.</p>
+        <form class="formulaire" action="confirmation.html" method="get">
+          <p class="champ">
+            <label class="champ__label" for="prenom">First name</label>
+            <input class="champ__saisie" id="prenom" name="prenom" type="text" placeholder="Your first name" autocomplete="given-name" required>
+          </p>
+          <p class="champ">
+            <label class="champ__label" for="email">Email address</label>
+            <input class="champ__saisie" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </p>
+          <p class="champ">
+            <label class="champ__label" for="message">Message</label>
+            <textarea class="champ__saisie" id="message" name="message" rows="4" placeholder="Write your message here…" required></textarea>
+          </p>
+          <button class="bouton bouton--principal" type="submit">Send message →</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <p class="pied__logo">[ SIMULACRE ]</p>
+      <p class="pied__nom">Maël Pecquet--Valleix</p>
+      <p class="pied__info">Tutorial group · C1</p>
+      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Project created in 2026 as an educational exercise at the MMi department in Montbéliard.</a></p>
+    </footer>
+  </body>
+</html>
