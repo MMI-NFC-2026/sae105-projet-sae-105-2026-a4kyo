@@ -5,146 +5,147 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Le futur simulé : ce que Matrix imaginait — Simulacre</title>
     <meta name="description" content="Matrix imagine un monde artificiel impossible à distinguer du réel. Ce scénario permet de regarder autrement nos expériences numériques.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="fr" href="/fr/futur-simule.html">
+    <link rel="alternate" hreflang="en" href="/en/simulated-future.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
   </head>
   <body>
     <header class="entete">
-      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-      <button class="entete__bouton" type="button" popovertarget="menu">
-        <img src="../assets/icons/menu.svg" alt="Ouvrir le menu" width="44" height="44">
+      <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+      <button class="bouton-icone" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img class="bouton-icone__image" src="/img/menu.svg" alt="" width="20" height="14">
       </button>
-
-      <nav class="menu" id="menu" popover aria-label="Menu principal">
-        <div class="menu__haut">
-          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-            <img src="../assets/icons/close.svg" alt="Fermer le menu" width="44" height="44">
-          </button>
-        </div>
-        <p class="libelle">// Navigation</p>
-        <ul class="menu__liste">
-          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
-          <li><a class="bouton bouton--menu" href="glossaire.html">Glossaire →</a></li>
-          <li><a class="bouton bouton--menu" href="autres-projets.html">Autres projets →</a></li>
-          <li><a class="bouton bouton--menu" href="a-propos.html">À propos →</a></li>
-          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
-          <li><a class="bouton bouton--menu" href="../en/simulated-future.html" hreflang="en">FR / Switch to English</a></li>
-        </ul>
-        <p class="menu__slogan">Le réel mérite qu’on le questionne.</p>
-      </nav>
     </header>
 
-    <main>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <div class="menu__haut">
+        <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+        <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+          <img class="bouton-icone__image" src="/img/fermer.svg" alt="" width="18" height="18">
+        </button>
+      </div>
+      <p class="libelle">// NAVIGATION</p>
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/articles.html">Articles →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/glossaire.html">Glossaire →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/autres-projets.html">Autres projets →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/a-propos.html">À propos →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/contact.html">Contact →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/simulated-future.html" hreflang="en" lang="en">FR / Switch to English</a></li>
+      </ul>
+      <p class="menu__slogan">LE RÉEL MÉRITE QU’ON LE QUESTIONNE.</p>
+    </nav>
+
+    <main class="contenu">
       <article class="article">
         <header class="article__entete">
-          <a class="article__retour" href="index.html">← Accueil</a>
+          <a class="retour" href="/fr/">← Accueil</a>
           <p class="libelle">// 01 — Prospective</p>
-          <h1 class="article__titre">Le futur simulé : ce que Matrix imaginait</h1>
+          <h1 class="titre-article">Le futur simulé : ce que <cite>Matrix</cite> imaginait</h1>
           <p class="article__auteur">Maël Pecquet--Valleix</p>
           <p class="article__lecture">2 min de lecture / FR</p>
         </header>
 
-        <p class="article__chapo">Matrix imagine un monde artificiel impossible à distinguer du réel. Ce scénario permet de regarder autrement nos expériences numériques.</p>
+        <p class="chapo"><cite>Matrix</cite> imagine un monde artificiel impossible à distinguer du réel. Ce scénario permet de regarder autrement nos expériences numériques.</p>
 
-        <figure class="article__figure">
-          <img src="../assets/img/a1-construct.webp" alt="Neo et Morpheus dans le Construct, un espace blanc infini." width="348" height="196">
-          <figcaption><a href="https://www.cosmos.so/e/544619121">Le Construct : un monde prêt à être programmé. Matrix (1999), les Wachowski. Via Cosmos.</a></figcaption>
+        <figure class="figure">
+          <img class="figure__image" src="/img/a1-construct.webp" alt="Neo et Morpheus dans le Construct, un espace blanc infini." width="348" height="196" data-grande-image="/img/a1-construct.webp">
+          <figcaption class="figure__legende"><a class="figure__lien" href="https://www.cosmos.so/e/544619121">Le Construct : un monde prêt à être programmé. <cite>Matrix</cite> (1999), les Wachowski. Via Cosmos.</a></figcaption>
         </figure>
-
-        <h2>Un monde entièrement fabriqué</h2>
-
-        <p>Neo vit dans une simulation sans le savoir. Son travail, ses déplacements et ses rencontres composent un quotidien qui lui semble évident. Le film pousse ainsi une inquiétude familière jusqu’à sa limite : comment reconnaître un monde fabriqué lorsque toutes les sensations paraissent cohérentes ? L’illusion ne concerne pas seulement une image trompeuse. Elle organise l’ensemble de l’expérience du personnage, jusqu’aux règles physiques qui encadrent ses gestes. Sortir de la Matrice signifie donc perdre ses habitudes autant que découvrir une vérité. Ce basculement donne une forme spectaculaire au doute et transforme une question abstraite en aventure vécue.</p>
-
-        <figure class="article__figure">
-          <img src="../assets/img/a1-architecture.webp" alt="Un bâtiment réel aux formes répétitives, qui ressemble à une image de synthèse." width="292" height="420" loading="lazy">
-          <figcaption><a href="https://www.cosmos.so/e/313074468">Une architecture réelle peut troubler notre regard. Photographie d’architecture. Via Cosmos / Flickr.</a></figcaption>
+        <h2 class="article__titre">Un monde entièrement fabriqué</h2>
+        <p class="article__texte">Neo vit dans une simulation sans le savoir. Son travail, ses déplacements et ses rencontres composent un quotidien qui lui semble évident. Le film pousse ainsi une inquiétude familière jusqu’à sa limite : comment reconnaître un monde fabriqué lorsque toutes les sensations paraissent cohérentes ? L’illusion ne concerne pas seulement une image trompeuse. Elle organise l’ensemble de l’expérience du personnage, jusqu’aux règles physiques qui encadrent ses gestes. Sortir de la Matrice signifie donc perdre ses habitudes autant que découvrir une vérité. Ce basculement donne une forme spectaculaire au doute et transforme une question abstraite en aventure vécue.</p>
+        <figure class="figure">
+          <img class="figure__image" src="/img/a1-architecture.webp" alt="Un bâtiment réel aux formes répétitives, qui ressemble à une image de synthèse." width="292" height="420" data-grande-image="/img/a1-architecture.webp">
+          <figcaption class="figure__legende"><a class="figure__lien" href="https://www.cosmos.so/e/313074468">Une architecture réelle peut troubler notre regard. Photographie d’architecture. Via Cosmos / Flickr.</a></figcaption>
         </figure>
-
-        <h2>Un futur arrivé autrement</h2>
-
-        <p>Regarder Matrix depuis le présent permet de comparer cette vision avec nos usages numériques. Les avatars, les images retouchées et les environnements virtuels nous donnent déjà accès à des représentations transformées. Pourtant, porter un casque reste une expérience située : on connaît généralement l’appareil utilisé et on peut interrompre la séance. Le monde physique ne disparaît pas derrière une simulation permanente. Le futur imaginé par le film ne s’est donc pas réalisé à l’identique. Certaines ressemblances sont frappantes, mais elles ne suffisent pas à effacer les différences entre une fiction totale et des dispositifs techniques qui proposent des expériences limitées.</p>
-
+        <h2 class="article__titre">Un futur arrivé autrement</h2>
+        <p class="article__texte">Regarder <cite>Matrix</cite> depuis le présent permet de comparer cette vision avec nos usages numériques. Les avatars, les images retouchées et les environnements virtuels nous donnent déjà accès à des représentations transformées. Pourtant, porter un casque reste une expérience située : on connaît généralement l’appareil utilisé et on peut interrompre la séance. Le monde physique ne disparaît pas derrière une simulation permanente. Le futur imaginé par le film ne s’est donc pas réalisé à l’identique. Certaines ressemblances sont frappantes, mais elles ne suffisent pas à effacer les différences entre une fiction totale et des dispositifs techniques qui proposent des expériences limitées.</p>
         <aside class="a-retenir">
           <p class="libelle">À retenir</p>
           <p class="a-retenir__texte">Une image réaliste n’est pas une preuve.</p>
         </aside>
+        <h2 class="article__titre">Ce que l’on peut en retenir</h2>
+        <p class="article__texte">L’intérêt de cette comparaison est moins de déclarer que le film avait tout prévu que de comprendre nos attentes. Pourquoi associons-nous une image réaliste à quelque chose de vrai ? Pourquoi une expérience immersive nous semble-t-elle parfois plus convaincante qu’une explication ? <cite>Matrix</cite> encourage à poser ces questions sans fournir une méthode scientifique pour y répondre. Une scène artificielle peut susciter une émotion réelle tout en restant inventée. Pour garder des repères, il faut donc examiner la source, le contexte et l’intention de ce qui nous est présenté. La fiction devient alors un point de départ pour exercer notre regard.</p>
 
-        <h2>Ce que l’on peut en retenir</h2>
-
-        <p>L’intérêt de cette comparaison est moins de déclarer que le film avait tout prévu que de comprendre nos attentes. Pourquoi associons-nous une image réaliste à quelque chose de vrai ? Pourquoi une expérience immersive nous semble-t-elle parfois plus convaincante qu’une explication ? Matrix encourage à poser ces questions sans fournir une méthode scientifique pour y répondre. Une scène artificielle peut susciter une émotion réelle tout en restant inventée. Pour garder des repères, il faut donc examiner la source, le contexte et l’intention de ce qui nous est présenté. La fiction devient alors un point de départ pour exercer notre regard.</p>
-
-        <footer class="article__pied">
-          <h2 class="libelle">Références</h2>
-          <p class="article__references">Matrix — les Wachowski, 1999.<br>
-          Jean Baudrillard — <cite>Simulacres et Simulation</cite>, Galilée, 1981.</p>
-          <h2 class="libelle">Pour continuer</h2>
-          <ul class="article__suite">
-            <li><a class="bouton bouton--suivant" href="theorie-simulation.html">Article suivant →</a></li>
-            <li><a class="bouton" href="articles.html">← Tous les articles</a></li>
-          </ul>
+        <footer class="references">
+          <p class="libelle">Références</p>
+          <p class="references__texte"><cite>Matrix</cite> — les Wachowski, 1999.<br>Jean Baudrillard — <cite>Simulacres et Simulation</cite>, Galilée, 1981.</p>
         </footer>
+
+        <nav class="continuer" aria-label="Pour continuer">
+          <p class="libelle">Pour continuer</p>
+          <ul class="continuer__liste">
+            <li class="continuer__item"><a class="bouton bouton--accent" href="/fr/theorie-simulation.html">Article suivant →</a></li>
+            <li class="continuer__item"><a class="bouton" href="/fr/articles.html">← Tous les articles</a></li>
+          </ul>
+        </nav>
       </article>
 
       <section class="complements">
-        <h2 class="titre-section titre-section--petit">Relire un futur passé</h2>
-        <p>Le futur antérieur confronte une vision passée du futur au présent. La simulation totale de Matrix est comparée aux technologies immersives actuelles, partielles et identifiables.</p>
+        <h2 class="titre-section" id="futur-passe">Relire un futur passé</h2>
+        <p>Le futur antérieur confronte une vision passée du futur au présent. La simulation totale de <cite>Matrix</cite> est comparée aux technologies immersives actuelles, partielles et identifiables.</p>
       </section>
 
       <section class="complements">
         <p class="libelle">// Repères historiques</p>
-        <h2 class="titre-section">Frise chronologique</h2>
+        <h2 class="titre-section titre-section--grand" id="frise">Frise chronologique</h2>
         <p>Des premiers dispositifs immersifs aux mondes simulés : techniques et idées n’avancent pas au même rythme.</p>
         <ol class="frise">
-          <li class="frise__etape">
-            <p class="frise__date">1968</p>
-            <div class="carte">
-              <h3 class="carte__titre">Un écran devant les yeux</h3>
-              <p class="carte__texte">Le casque d’Ivan Sutherland pose un jalon des images informatiques immersives.</p>
-              <a class="lien" href="https://computerhistory.org/vr-history-mn-112023/">Computer History Museum ↗</a>
+          <li class="frise__jalon">
+            <p class="frise__annee"><time datetime="1968">1968</time></p>
+            <div class="frise__bloc">
+              <h3 class="frise__titre">Un écran devant les yeux</h3>
+              <p class="frise__texte">Le casque d’Ivan Sutherland pose un jalon des images informatiques immersives.</p>
+              <a class="lien-bleu" href="https://computerhistory.org/vr-history-mn-112023/">Computer History Museum ↗</a>
             </div>
           </li>
-          <li class="frise__etape">
-            <p class="frise__date">Années 1980</p>
-            <div class="carte">
-              <h3 class="carte__titre">Le VIEW de la NASA</h3>
-              <p class="carte__texte">Casques et dispositifs d’interaction se combinent dans des expériences d’environnements virtuels.</p>
-              <a class="lien" href="https://ntrs.nasa.gov/citations/19890044246">Archives NASA ↗</a>
+          <li class="frise__jalon">
+            <p class="frise__annee">Années <time datetime="1980">1980</time></p>
+            <div class="frise__bloc">
+              <h3 class="frise__titre">Le VIEW de la NASA</h3>
+              <p class="frise__texte">Casques et dispositifs d’interaction se combinent dans des expériences d’environnements virtuels.</p>
+              <a class="lien-bleu" href="https://ntrs.nasa.gov/citations/19890044246">Archives NASA ↗</a>
             </div>
           </li>
-          <li class="frise__etape">
-            <p class="frise__date">1999</p>
-            <div class="carte">
-              <h3 class="carte__titre">Matrix : un monde fictif</h3>
-              <p class="carte__texte">Le film imagine une simulation vécue comme le réel. C’est un récit, pas une prévision technologique.</p>
-              <a class="lien" href="https://www.allocine.fr/film/fichefilm_gen_cfilm%3D19776.html">Film et bande-annonce ↗</a>
+          <li class="frise__jalon">
+            <p class="frise__annee"><time datetime="1999">1999</time></p>
+            <div class="frise__bloc">
+              <h3 class="frise__titre"><cite>Matrix</cite> : un monde fictif</h3>
+              <p class="frise__texte">Le film imagine une simulation vécue comme le réel. C’est un récit, pas une prévision technologique.</p>
+              <a class="lien-bleu" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=19776.html">Film et bande-annonce ↗</a>
             </div>
           </li>
-          <li class="frise__etape">
-            <p class="frise__date">2003</p>
-            <div class="carte">
-              <h3 class="carte__titre">L’argument de la simulation</h3>
-              <p class="carte__texte">Nick Bostrom formule un raisonnement philosophique. Il ne démontre pas que notre monde est simulé.</p>
-              <a class="lien" href="https://simulation-argument.com/simulation/">Lire le texte ↗</a>
+          <li class="frise__jalon">
+            <p class="frise__annee"><time datetime="2003">2003</time></p>
+            <div class="frise__bloc">
+              <h3 class="frise__titre">L’argument de la simulation</h3>
+              <p class="frise__texte">Nick Bostrom formule un raisonnement philosophique. Il ne démontre pas que notre monde est simulé.</p>
+              <a class="lien-bleu" href="https://simulation-argument.com/simulation/">Lire le texte ↗</a>
             </div>
           </li>
-          <li class="frise__etape">
-            <p class="frise__date">Demain ?</p>
-            <div class="carte">
-              <h3 class="carte__titre">Une question ouverte</h3>
-              <p class="carte__texte">Des images plus convaincantes ne prouvent pas qu’une simulation totale soit possible. Ce futur reste hypothétique.</p>
+          <li class="frise__jalon">
+            <p class="frise__annee">Demain ?</p>
+            <div class="frise__bloc">
+              <h3 class="frise__titre">Une question ouverte</h3>
+              <p class="frise__texte">Des images plus convaincantes ne prouvent pas qu’une simulation totale soit possible. Ce futur reste hypothétique.</p>
             </div>
           </li>
         </ol>
       </section>
     </main>
 
+    <dialog class="visionneuse" id="visionneuse" aria-label="Image agrandie">
+      <img class="visionneuse__image" src="/img/a1-construct.webp" alt="" width="350" height="350">
+    </dialog>
+
     <footer class="pied">
       <p class="pied__logo">[ SIMULACRE ]</p>
       <p class="pied__nom">Maël Pecquet--Valleix</p>
-      <p class="pied__info">Groupe de TP · C1</p>
-      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
-      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMi de Montbéliard</a></p>
+      <p class="pied__texte">Groupe de TP · C1</p>
+      <p class="pied__texte"><a class="lien-bleu" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__texte">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département <a class="lien-bleu" href="https://mmi-montbeliard.fr/">MMi de Montbéliard</a>.</p>
     </footer>
   </body>
 </html>

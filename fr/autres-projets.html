@@ -4,79 +4,69 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Autres projets — Simulacre</title>
-    <meta name="description" content="Découvrir les autres projets étudiants réalisés dans notre groupe de TP en MMi.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../css/style.css">
+    <meta name="description" content="Les autres projets éditoriaux du groupe de TP C1, BUT MMI Montbéliard.">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="fr" href="/fr/autres-projets.html">
+    <link rel="alternate" hreflang="en" href="/en/other-projects.html">
+    <link rel="stylesheet" href="/css/style.css">
   </head>
   <body>
     <header class="entete">
-      <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-      <button class="entete__bouton" type="button" popovertarget="menu">
-        <img src="../assets/icons/menu.svg" alt="Ouvrir le menu" width="44" height="44">
+      <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+      <button class="bouton-icone" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img class="bouton-icone__image" src="/img/menu.svg" alt="" width="20" height="14">
       </button>
-
-      <nav class="menu" id="menu" popover aria-label="Menu principal">
-        <div class="menu__haut">
-          <a class="entete__logo" href="index.html" aria-label="[ SIMULACRE ] — accueil">[ SIMULACRE ]</a>
-          <button class="entete__bouton" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-            <img src="../assets/icons/close.svg" alt="Fermer le menu" width="44" height="44">
-          </button>
-        </div>
-        <p class="libelle">// Navigation</p>
-        <ul class="menu__liste">
-          <li><a class="bouton bouton--menu" href="articles.html">Articles →</a></li>
-          <li><a class="bouton bouton--menu" href="glossaire.html">Glossaire →</a></li>
-          <li><a class="bouton bouton--menu" href="autres-projets.html">Autres projets →</a></li>
-          <li><a class="bouton bouton--menu" href="a-propos.html">À propos →</a></li>
-          <li><a class="bouton bouton--menu" href="contact.html">Contact →</a></li>
-          <li><a class="bouton bouton--menu" href="../en/other-projects.html" hreflang="en">FR / Switch to English</a></li>
-        </ul>
-        <p class="menu__slogan">Le réel mérite qu’on le questionne.</p>
-      </nav>
     </header>
 
-    <main>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <div class="menu__haut">
+        <a class="logo" href="/fr/">[ SIMULACRE ]</a>
+        <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+          <img class="bouton-icone__image" src="/img/fermer.svg" alt="" width="18" height="18">
+        </button>
+      </div>
+      <p class="libelle">// NAVIGATION</p>
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/articles.html">Articles →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/glossaire.html">Glossaire →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/autres-projets.html">Autres projets →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/a-propos.html">À propos →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/fr/contact.html">Contact →</a></li>
+        <li class="menu__item"><a class="bouton bouton--menu" href="/en/other-projects.html" hreflang="en" lang="en">FR / Switch to English</a></li>
+      </ul>
+      <p class="menu__slogan">LE RÉEL MÉRITE QU’ON LE QUESTIONNE.</p>
+    </nav>
+
+    <main class="contenu">
       <section class="page">
-        <p class="libelle">// Explorer · FR</p>
-        <h1>Autres projets</h1>
-        <p>Découvrir les autres projets étudiants réalisés dans notre groupe de TP en MMi.</p>
-        <ul class="liste-cartes">
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">Cité promise</h2>
-              <p class="carte__texte">Mathis Michel</p>
-              <a class="lien" href="https://www.figma.com/design/J7niTc0wcAQf2lAEAflDGw/Untitled?node-id=0-1">Voir la maquette ↗</a>
-            </div>
+        <p class="libelle">// EXPLORER · FR</p>
+        <h1 class="titre-page">Autres projets</h1>
+        <p class="page__intro">Découvrir les autres projets étudiants réalisés dans notre groupe de TP en MMi.</p>
+        <ul class="tuiles">
+          <li class="terme">
+            <h2 class="terme__mot">Cité promise</h2>
+            <p class="terme__definition">Mathis Michel</p>
+            <a class="lien-bleu" href="https://www.figma.com/design/J7niTc0wcAQf2lAEAflDGw/Untitled?node-id=0-1">Voir le projet ↗</a>
           </li>
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">Prédéstiné</h2>
-              <p class="carte__texte">Alicia Carriero</p>
-            </div>
+          <li class="terme">
+            <h2 class="terme__mot">Prédéstiné</h2>
+            <p class="terme__definition">Alicia Carriero</p>
           </li>
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">Rétro’spec</h2>
-              <p class="carte__texte">Alizée Castro</p>
-            </div>
+          <li class="terme">
+            <h2 class="terme__mot">Rétro’spec</h2>
+            <p class="terme__definition">Alizée Castro</p>
           </li>
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">Archi’futur</h2>
-              <p class="carte__texte">Clara Laprade</p>
-            </div>
+          <li class="terme">
+            <h2 class="terme__mot">Archi’futur</h2>
+            <p class="terme__definition">Clara Laprade</p>
           </li>
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">1984//NOW</h2>
-              <p class="carte__texte">Maily Lorgouilloux</p>
-            </div>
+          <li class="terme">
+            <h2 class="terme__mot">1984//NOW</h2>
+            <p class="terme__definition">Maily Lorgouilloux</p>
           </li>
-          <li>
-            <div class="carte">
-              <h2 class="carte__titre">Nexus Reality</h2>
-              <p class="carte__texte">Hanaé Delaire</p>
-            </div>
+          <li class="terme">
+            <h2 class="terme__mot">Nexus Reality</h2>
+            <p class="terme__definition">Hanaé Delaire</p>
           </li>
         </ul>
       </section>
@@ -85,9 +75,9 @@
     <footer class="pied">
       <p class="pied__logo">[ SIMULACRE ]</p>
       <p class="pied__nom">Maël Pecquet--Valleix</p>
-      <p class="pied__info">Groupe de TP · C1</p>
-      <p class="pied__info"><a class="pied__mail" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
-      <p class="pied__info"><a href="https://www.iut-nfc.univ-fcomte.fr/b-u-t-metiers-du-multimedia-et-de-linternet/">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMi de Montbéliard</a></p>
+      <p class="pied__texte">Groupe de TP · C1</p>
+      <p class="pied__texte"><a class="lien-bleu" href="mailto:mael.pecquet--valleix@edu.univ-fcomte.fr">mael.pecquet--valleix@edu.univ-fcomte.fr</a></p>
+      <p class="pied__texte">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département <a class="lien-bleu" href="https://mmi-montbeliard.fr/">MMi de Montbéliard</a>.</p>
     </footer>
   </body>
 </html>
